@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pro Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-wrapper">
+        <header>
+            <h1>Task<span>Master</span></h1>
+            <p id="current-time"></p>
+        </header>
+
+        <div class="input-section">
+    <input type="text" id="todo-input" placeholder="Task description...">
+    
+    <div class="time-picker-custom">
+        <select id="hours-select"></select>
+        <select id="mins-select"></select>
+        <select id="ampm-select">
+            <option value="AM">AM</option>
+            <option value="PM">PM</option>
+        </select>
+    </div>
+
+    <button id="add-btn">Set Reminder</button>
+</div>
+
+        <ul id="todo-list"></ul>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
